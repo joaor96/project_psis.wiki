@@ -3,7 +3,7 @@ Welcome to the project_psis wiki!
 The goal of the project was to create an image repository, which could be accessed and changed by multiple clients.
 The processes present are: Clients, Servers and 1 Gateway.
 
-Main behavior:
+# Main behavior:
 
 The gateway is running since the beginning, waiting for the connection of the servers and the clients. 1 server needs to contact the gateway before a client can access the repository, if not, the client won't be able to connect to any server.
 
