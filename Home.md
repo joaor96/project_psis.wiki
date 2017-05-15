@@ -12,7 +12,7 @@ The server has a specific port, defined by his pid, and contacts the gateway, wh
 The client then can contact the gateway and receive a server address, which it can then use to connect to the assigned server. From the on, the client can send instructions to the server, based on a series of functions corresponding to the API, present in the file library.c and defined in library.h.
 The repository of images is implemented through a list, present in all the servers to guarantee that no information is lost.
 
-Instruction Processing:
+## Instruction Processing:
 
 When the client sends the server an instruction, the server sends that instruction to the gateway, together with the own address and the client socket number. 
 The gateway receives that message and sends it to all the servers, always by the same order to guarantee synchronization. 
