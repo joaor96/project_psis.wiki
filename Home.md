@@ -7,9 +7,9 @@ The processes present are: Clients, Servers and 1 Gateway.
 
 The gateway is running since the beginning, waiting for the connection of the servers and the clients. 1 server needs to contact the gateway before a client can access the repository, if not, the client won't be able to connect to any server.
 
-The server has a specific port, defined by his pid, and contacts the gateway, which keeps the active servers on a list. The connections between the clients and servers to the gateway is made though a socket datagram, while the connection between the clients and the respective server is made through a socket stream.
+The server has a specific port, defined by his pid, and contacts the gateway, which keeps the active servers on a list. The connections between the clients and servers to the gateway is made through a socket stream, as is the connection between the clients and the respective server.
 
-The client then can contact the gateway and receive a server address, which it can then use to connect to the assigned server. From the on, the client can send instructions to the server, based on a series of functions corresponding to the API, present in the file library.c and defined in library.h.
+The client then can contact the gateway and receive a server address, which can then be used to connect to the assigned server. From then on, the client can send instructions to the server, based on a series of functions corresponding to the API, present in the file library.c and defined in library.h.
 The repository of images is implemented through a list, present in all the servers to guarantee that no information is lost.
 
 ## Instruction Processing:
