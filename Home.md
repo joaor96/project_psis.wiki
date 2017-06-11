@@ -17,3 +17,14 @@ The repository of images is implemented through a list, present in all the serve
 When the client sends the server an instruction, the server sends that instruction to the gateway, together with the own address and the client socket number. 
 The gateway receives that message and sends it to all the servers, always by the same order to guarantee synchronization. 
 The servers then receive the message from the gateway, call the function that executes it and, if the server executing is the server that sent the message in the first place, sends the expected answer to the client, identified by the client socket number.
+
+
+
+gw: 
+gcc -g gw.c gw_library.c list.c -o gw -lpthread
+
+server: 
+gcc -g server.c server_library.c list.c -o server -lpthread
+
+client: 
+gcc -g client.c library.c -o client
